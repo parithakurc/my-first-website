@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+nav{
+    height: 80px;
+    width: 1273px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+.social-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.social-links a{
+    text-decoration: none;
+    color: black;
+    width: auto;
+    overflow: visible;
+    padding: 5px 20px;
+}
+.hello{
+    margin: 100px 100px;
+    color: white;
+}
+.hello h1{
+    font-size: 70px;
+    margin-top: 20px;
+    color: white;
+}
+.hello h3{
+    font-size: smaller;
+    letter-spacing: 5px;
+    color: brown;
+}
+.hello span{
+    font-style: italic;
+}
+.hello p{
+    width: 500px;
+    line-height: 25px;
+}
+section button:first-of-type{
+    color: black;
+    border-radius: 25px;
+    padding: 10px 15px;
+    background-color: palevioletred;
+    margin: 30px 30px;
+}
+section button{
+    background-color: chocolate;
+    border-radius: 25px;
+    color: black;
+    padding: 10px 15px;
+}
+section button:hover{
+    cursor: pointer;
+    background-color: blue;
+}
+section button:first-of-type:hover{
+    cursor: move;
+    background-color: darkorchid;
+}
+.main{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+.left-box{
+    font-size: 25px;
+    display: flex;
+    font-weight: bold;
+    color: rgb(160, 111, 68);
+    gap: 5px;
+}
+.main .pari{
+    font-size: 25px;
+    margin-left: 100px;
+    font-weight:normal;
+    display: flex;
+    color: rgb(37, 106, 51);
+}
+.main .khushi{
+    font-size: 25px;
+    display: flex;
+    color: rgb(139, 132, 48);
+    margin-left: 100px;
+}
+.photo img{
+    height: auto;
+    margin: 0px 170px;
+    color: black;
+}
+.photo{
+    flex: 10;
+    justify-content: flex-end;
+    text-align: right;
+ margin-top: -300px;
+    display: flex;
+    background-size: 20px;
+}
